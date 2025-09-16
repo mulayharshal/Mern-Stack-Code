@@ -1,0 +1,29 @@
+ #container{
+    height: 600px;
+    width: 80%;
+    background-color: 10px auto;
+    margin: 10px auto;
+    border: 2px solid black;
+    display: flex;
+    flex-direction: column ;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    align-content: flex-start ;
+ }
+ #orange{
+    align-self: flex-start;
+    flex-basis: 50px;
+ }
+ #blue{
+    flex-basis: 400px;
+
+ }
+ h1{
+    text-align: center;
+ }
+ #container div{
+    height:100px;
+    width: 305px;
+    color: white;
+    text-align: center;
+ }

@@ -1,0 +1,7 @@
+button{
+    font-size: 100px ;
+    border-radius: 0.15em ;
+    border: 5px solid green;
+    padding-left: 1em;
+    padding-right: 1em ; 
+}

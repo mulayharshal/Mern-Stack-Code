@@ -1,0 +1,15 @@
+h1{
+    text-align: center;
+    text-decoration: underline red dotted ;
+    letter-spacing: 5px;
+}
+
+h2{
+    text-align: right;
+    text-decoration: line-through white ;
+}
+
+p{
+    text-align: justify;
+    line-height: 3;
+}

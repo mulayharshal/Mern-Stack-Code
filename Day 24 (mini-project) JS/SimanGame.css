@@ -1,0 +1,34 @@
+ body{
+    text-align: center;
+ }
+ #box{
+    display: flex;
+    justify-content: center ;
+ }
+ 
+ .bbox{
+    height: 200px;
+    width: 200px;
+    border-radius: 2.5rem;
+    border: 7px black solid;
+    margin: 3rem;
+ }
+ .one{
+    background-color: #d95980;
+ }
+ .two{
+    background-color: #63aac0;
+ }
+ .three{
+    background-color: #f99b45;
+ }
+ .four{
+    background-color: #819ff9;
+ }
+
+ .flash{
+    background-color: wheat;
+ }
+ .userFlash{
+   background-color: green;
+ }
